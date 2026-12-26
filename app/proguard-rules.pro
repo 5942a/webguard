@@ -1,4 +1,1 @@
--dontwarn org.bouncycastle.**
--dontwarn org.openjsse.**
 -keep class okhttp3.** { *; }
--keep interface okhttp3.** { *; }

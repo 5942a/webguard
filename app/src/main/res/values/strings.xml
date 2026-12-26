@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">DeepSeek 语音助手</string>
-    <string name="hint_key">请输入你的 DeepSeek API Key (sk-...)</string>
-    <string name="save_key">保存并验证</string>
-    <string name="clear_key">清除 Key</string>
+    <string name="hint_key">请输入 DeepSeek API Key</string>
+    <string name="save_key">保存</string>
+    <string name="clear_key">清除</string>
     <string name="record">按住说话</string>
     <string name="status_idle">就绪</string>
 </resources>

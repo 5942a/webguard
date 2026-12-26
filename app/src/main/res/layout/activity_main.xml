@@ -2,29 +2,37 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:orientation="vertical" android:padding="20dp"
     android:layout_width="match_parent" android:layout_height="match_parent">
-    <TextView android:id="@+id/title" android:text="@string/app_name"
-        android:textSize="20sp" android:textStyle="bold"
-        android:layout_marginBottom="12dp"
-        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+    <TextView android:text="@string/app_name" android:textSize="20sp"
+        android:textStyle="bold" android:layout_marginBottom="12dp"
+        android:layout_width="wrap_content" android:layout_height="wrap_content" />
+
     <com.google.android.material.textfield.TextInputEditText
         android:id="@+id/keyInput" android:hint="@string/hint_key"
         android:inputType="textPassword"
-        android:layout_width="match_parent" android:layout_height="wrap_content"/>
-    <LinearLayout android:orientation="horizontal"
-        android:layout_width="match_parent" android:layout_height="wrap_content"
-        android:layout_marginTop="8dp">
+        android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+    <LinearLayout android:orientation="horizontal" android:layout_marginTop="8dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content">
         <Button android:id="@+id/btnSave" android:text="@string/save_key"
-            android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content"/>
+            android:layout_weight="1" android:layout_width="0dp"
+            android:layout_height="wrap_content" />
         <Button android:id="@+id/btnClear" android:text="@string/clear_key"
-            android:layout_weight="1" android:layout_width="0dp" android:layout_height="wrap_content"/>
+            android:layout_weight="1" android:layout_width="0dp"
+            android:layout_height="wrap_content" />
     </LinearLayout>
+
     <TextView android:id="@+id/status" android:text="@string/status_idle"
         android:layout_marginTop="16dp" android:textSize="16sp"
-        android:layout_width="match_parent" android:layout_height="wrap_content"/>
-    <TextView android:id="@+id/result" android:text="识别/回复会显示在这里"
-        android:layout_marginTop="12dp" android:minLines="3"
-        android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+    <ScrollView android:layout_marginTop="12dp" android:layout_weight="1"
+        android:layout_width="match_parent" android:layout_height="0dp">
+        <TextView android:id="@+id/result" android:text="识别与回复显示在这里"
+            android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </ScrollView>
+
     <Button android:id="@+id/btnRecord" android:text="@string/record"
-        android:layout_marginTop="24dp" android:layout_gravity="center"
-        android:layout_width="200dp" android:layout_height="80dp"/>
+        android:layout_marginTop="16dp" android:layout_gravity="center"
+        android:layout_width="200dp" android:layout_height="72dp" />
 </LinearLayout>
